@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quran Word-by-Word Reader</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>قارئ القرآن كلمة بكلمة</h1>
+      <p>انسخ نصًا عربيًا أو استخدم العينة لتشغيل الصوت كلمة بكلمة.</p>
+    </header>
+
+    <section class="controls">
+      <label for="textSource">النص العربي:</label>
+      <textarea id="textSource" rows="5" placeholder="أدخل نص القرآن هنا...">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ
+الرَّحْمَٰنِ الرَّحِيمِ
+مَالِكِ يَوْمِ الدِّينِ
+إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ
+اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ
+صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ</textarea>
+
+      <div class="row">
+        <button id="loadSample">تحميل عينة</button>
+        <button id="playButton">تشغيل كلمة بكلمة</button>
+        <button id="stopButton">إيقاف</button>
+      </div>
+
+      <div class="row">
+        <label for="voiceSelect">الصوت:</label>
+        <select id="voiceSelect"></select>
+      </div>
+
+      <div class="row range-row">
+        <label for="speedRange">السرعة: <span id="speedValue">1.0</span></label>
+        <input type="range" id="speedRange" min="0.5" max="2.0" step="0.1" value="1.0" />
+      </div>
+
+      <div id="status" class="status"></div>
+    </section>
+
+    <section class="reader">
+      <h2>الكلمات:</h2>
+      <div id="wordContainer" class="word-container" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

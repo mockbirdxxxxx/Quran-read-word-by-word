@@ -1,0 +1,147 @@
+:root {
+  color-scheme: dark;
+  background: #0b1220;
+  color: #eef2ff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  border-radius: 24px;
+  background: rgba(17, 25, 45, 0.95);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+header h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2rem, 2.8vw, 3rem);
+}
+
+header p {
+  margin: 0;
+  line-height: 1.8;
+  opacity: 0.8;
+}
+
+.controls {
+  margin-top: 1.5rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+textarea {
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  background: rgba(255, 255, 255, 0.04);
+  color: #f8fafc;
+  padding: 1rem;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  direction: rtl;
+  text-align: right;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  margin: 1rem 0;
+}
+
+button,
+select,
+input[type="range"] {
+  font: inherit;
+}
+
+button {
+  border: none;
+  border-radius: 14px;
+  padding: 0.85rem 1.4rem;
+  background: #4f63ff;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  background: #5d72ff;
+}
+
+select {
+  width: 100%;
+  max-width: 100%;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.05);
+  color: #eef2ff;
+  padding: 0.85rem 1rem;
+}
+
+.range-row {
+  gap: 0.75rem;
+}
+
+#speedRange {
+  width: 100%;
+}
+
+.status {
+  min-height: 1.5rem;
+  opacity: 0.9;
+}
+
+.reader {
+  margin-top: 2rem;
+}
+
+.word-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 1rem;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  min-height: 220px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.word-container span {
+  padding: 0.5rem 0.75rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.06);
+  transition: background 0.2s ease, transform 0.2s ease;
+  font-size: 1.2rem;
+}
+
+.word-container span.active {
+  background: #90b7ff;
+  color: #07206c;
+  transform: scale(1.05);
+}
+
+@media (max-width: 640px) {
+  .row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
